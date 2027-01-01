@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fbfaf8">
+  <title>Harshad Prasad · Aspiring AI/ML Engineer</title>
+  <meta name="description" content="Harshad Prasad, a third-year AI/ML student in Mumbai. Explore a plant disease classifier, FareSentry, sensor systems and other software projects.">
+  <link rel="icon" type="image/jpeg" href="assets/harshad.jpg">
+  <link rel="preload" href="assets/inter-400.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="dialogs.css">
+  <link rel="stylesheet" href="responsive.css">
+  <script defer src="vendor/qr.js"></script>
+  <script defer src="content.js"></script>
+  <script defer src="profile.js"></script>
+  <script defer src="share.js"></script>
+</head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5 15.4 6.5M8.6 13.5l6.8 4"/></symbol>
+    <symbol id="job" viewBox="0 0 24 24"><path d="M8 6V4q0-2 2-2h4q2 0 2 2v2M8 6v14m8-14v14"/><rect x="2" y="6" width="20" height="14" rx="2"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="m1.5 10 10.5-5 10.5 5L12 15 1.5 10Zm4 2.2V17Q12 21 18.5 17v-4.8M22 11v6"/></symbol>
+    <symbol id="message" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path d="M3 3v16q0 2 2 2h16M8 16v-4m5 4V5m5 11V9"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .65C5.62.65.5 5.82.5 12.22c0 5.1 3.3 9.46 7.86 10.99.57.1.78-.25.78-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.02 1.77 2.69 1.26 3.35.97.1-.75.4-1.26.73-1.55-2.55-.3-5.24-1.29-5.24-5.72 0-1.27.45-2.3 1.18-3.11-.12-.29-.51-1.47.12-3.07 0 0 .97-.32 3.17 1.19a11.2 11.2 0 0 1 5.78 0c2.19-1.51 3.16-1.19 3.16-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.69 5.42-5.26 5.71.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.57 11.57 0 0 0 23.5 12.22C23.5 5.82 18.35.65 12 .65Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><rect x="2" y="9" width="4.5" height="13"/><circle cx="4.2" cy="4.3" r="2.4"/><path d="M9 9h4.3v1.8Q14.8 8.5 17.4 8.5Q22 8.5 22 14v8h-4.4v-7c0-3.8-4.2-3.9-4.2 0v7H9Z"/></g></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></symbol>
+    <symbol id="cards" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v11h2"/></symbol>
+    <symbol id="qr" viewBox="0 0 24 24"><path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zM15 15h2v2h4m-6 4h3m3-8v1m0 7h.1"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="whatsapp" viewBox="0 0 24 24"><path d="M7 20.5 2 22l1.5-5A10 10 0 1 1 7 20.5Z"/><path stroke="none" fill="currentColor" d="M8 6.5q1 0 1.5 1l1 2q0 .5-1.3 1.7 1 2.4 3.8 3.6l1.5-1.6 2.7 1.3q1.4.7 0 2.4-1.6 1.6-5.8-.7-3.7-2.2-5-6.7-.4-1.6 1.6-3Z"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q6 2 2 5v14q5-2 10 1 5-3 10-1V5q-5-3-10 1v14"/></symbol>
+    <symbol id="school" viewBox="0 0 24 24"><path d="M2 9h20L12 3 2 9ZM2 21h20M5 12v6m5-6v6m4-6v6m5-6v6"/></symbol>
+    <symbol id="badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="7"/><path d="M8 15 6 22l6-3 6 3-2-7M9 9l2 2 4-4"/></symbol>
+  </svg>
+
+  <main class="layout">
+    <aside class="identity" aria-labelledby="name">
+      <div class="profile">
+        <div class="portrait-row">
+          <img class="portrait" width="180" height="180" src="assets/harshad.jpg" alt="Harshad Prasad’s GitHub avatar">
+          <button type="button" id="share-open" aria-haspopup="dialog"><svg><use href="#share"/></svg> Share</button>
+        </div>
+        <div class="name-row">
+          <h1 id="name">Harshad Prasad</h1>
+          <span class="year"><svg><use href="#cap"/></svg>Year 3</span>
+        </div>
+        <ul class="facts">
+          <li><svg><use href="#job"/></svg>Aspiring AI/ML Engineer</li>
+          <li><svg><use href="#cap"/></svg>Artificial Intelligence &amp; Machine Learning</li>
+          <li><svg><use href="#message"/></svg><a href="https://www.linkedin.com/in/harshad-prasad-a27791305/" target="_blank" rel="noopener noreferrer">Message me on LinkedIn</a></li>
+          <li><svg><use href="#pin"/></svg>Mumbai, Maharashtra, India</li>
+          <li><svg><use href="#time"/></svg><span><time id="mumbai">India Standard Time</time> (UTC +05:30)</span></li>
+        </ul>
+        <ul class="tags">
+          <li>Machine Learning</li><li>Python</li><li>Computer Vision</li><li>Internet of Things</li>
+        </ul>
+        <div class="bio">
+          <p>I build AI and web apps with Python.</p>
+          <p>I use computer vision to spot diseases in leaves. I’ve also built a flight price tracker and a sensor display for caregivers.</p>
+        </div>
+        <p class="credit">Built by Harshad Prasad</p>
+      </div>
+      <nav class="dock" aria-label="Contact and résumé">
+        <div>
+          <a class="primary" href="https://www.linkedin.com/in/harshad-prasad-a27791305/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+          <a href="Harshad-Prasad-Resume.pdf" download>Résumé</a>
+        </div>
+        <a href="https://github.com/harshadtech22" target="_blank" rel="noopener noreferrer" aria-label="Harshad on GitHub"><svg><use href="#github"/></svg></a>
+      </nav>
+    </aside>
+
+    <section class="gallery" aria-label="Projects and background">
+      <article class="card featured">
+        <h2>Plant Disease Detection</h2>
+        <p>My TensorFlow model identifies plant diseases from leaf images. It runs in a Flask web app and a Tkinter desktop app.</p>
+        <a class="media" href="assets/plant-detection.svg" target="_blank" rel="noopener" aria-label="Open the animated plant disease detection diagram in a new tab">
+          <img src="assets/plant-detection.svg" width="680" height="432" alt="A leaf image passes through a convolutional neural network for classification.">
+        </a>
+      </article>
+      <article class="card featured">
+        <h2>FareSentry</h2>
+        <p>Compare live fares, airlines and flight times by city or airport code.</p>
+        <a class="media" href="assets/faresentry.svg" target="_blank" rel="noopener" aria-label="Open the animated FareSentry route diagram in a new tab">
+          <img src="assets/faresentry.svg" width="680" height="480" alt="An example search from London Heathrow to Dubai through Google Flights.">
+        </a>
+      </article>
+
+      <article class="card github-card" aria-label="GitHub contributions">
+        <a class="card-header" href="https://github.com/harshadtech22" target="_blank" rel="noopener noreferrer">
+          <span class="brand git"><svg><use href="#github"/></svg></span><span>@harshadtech22</span>
+        </a>
+        <div class="calendar" id="calendar" tabindex="0" role="region" aria-label="2026 GitHub activity. Scroll horizontally to see earlier months."></div>
+        <p class="note">In 2026, I made <strong id="contributions"></strong> contributions on GitHub. I use GitHub to share my work on Python tools, web applications and machine learning. December was my most active month.</p>
+        <a class="action" href="https://github.com/harshadtech22" target="_blank" rel="noopener noreferrer"><svg><use href="#chart"/></svg> View on GitHub</a>
+      </article>
+      <article class="card network-card">
+        <h2>Skills network</h2>
+        <div id="skills" class="network">
+          <svg class="wires" viewBox="0 0 340 308" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M68 83 170 108 272 83M170 83V225M68 225 170 200 272 225" stroke="#202020" fill="none"/>
+            <g fill="#111"><circle cx="68" cy="83" r="2.4"/><circle cx="170" cy="83" r="2.4"/><circle cx="272" cy="83" r="2.4"/><circle cx="68" cy="225" r="2.4"/><circle cx="170" cy="225" r="2.4"/><circle cx="272" cy="225" r="2.4"/><circle cx="170" cy="108" r="4" stroke="#bfdfff" stroke-width="3"/><circle cx="170" cy="200" r="4" stroke="#e3c5fd" stroke-width="3"/></g>
+          </svg>
+          <button class="hub" data-panel="skills" aria-label="View all technical skills"><span>Harshad</span><img src="assets/harshad.jpg" width="60" height="60" alt=""></button>
+        </div>
+      </article>
+
+      <article class="card projects">
+        <div class="card-header">
+          <span class="brand"><svg><use href="#code"/></svg></span>
+          <h2>More projects</h2>
+          <div class="switcher">
+            <button id="prev" aria-label="Previous project"><svg><use href="#arrow"/></svg></button>
+            <span id="position"></span>
+            <button id="next" aria-label="Next project"><svg><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+        <div id="project" aria-live="polite" aria-atomic="true"></div>
+        <button class="action" data-panel="projects"><svg><use href="#cards"/></svg> View all projects</button>
+      </article>
+
+      <article class="card compact hackathons">
+        <h2><button class="heading-button" data-panel="events">Hackathons<svg><use href="#arrow"/></svg></button></h2>
+        <ul>
+          <li>Gen AI Exchange Hackathon 2025</li><li>Aarohan 1.0</li>
+          <li>India AI Impact Buildathon</li><li>Game X Innovate Hacksprint v7.0</li>
+        </ul>
+      </article>
+
+      <article class="card certificates">
+        <h2>Certifications</h2>
+        <ul>
+          <li><svg><use href="#badge"/></svg><div>SkillEcted<small>June 2025</small></div></li>
+          <li><svg><use href="#badge"/></svg><div>Scaler<small>January 2025</small></div></li>
+          <li><svg><use href="#badge"/></svg><div>Global Academy for Information Technology (Global ACT)<small>September 2022</small></div></li>
+          <li><svg><use href="#badge"/></svg><div>Sololearn<small>August 2022</small></div></li>
+          <li><svg><use href="#badge"/></svg><div>iBase Electrosoft LLP</div></li>
+        </ul>
+      </article>
+
+      <article class="card milestones">
+        <div class="card-header"><a class="brand in" href="https://www.linkedin.com/in/harshad-prasad-a27791305/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg><use href="#linkedin"/></svg></a><h2>Learning milestones</h2></div>
+        <button class="timeline" data-panel="milestones" aria-label="View dated milestones from 2022 to 2026">
+          <svg class="pathchart" viewBox="0 0 340 208" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="wash" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#abd9ff" stop-opacity=".9"/><stop offset="1" stop-color="#e1f1ff" stop-opacity=".2"/></linearGradient></defs>
+            <path d="M24 9V183M120 9V183M216 9V183M312 9V183" stroke="#b2b2b2" stroke-dasharray="3 4"/>
+            <path d="M24 140 120 106 216 77 312 46V183H24Z" fill="url(#wash)"/>
+            <path d="M24 140 120 106 216 77 312 46" stroke="#3597e3" fill="none" stroke-width="2"/>
+          </svg>
+          <span style="--x:7.06%;--y:67.31%"><b>2022</b><em>Sololearn</em></span>
+          <span style="--x:35.29%;--y:50.96%"><b>2024</b><em>FareSentry</em></span>
+          <span style="--x:63.53%;--y:37.02%"><b>2025</b><em>Gen AI</em></span>
+          <span style="--x:91.76%;--y:22.12%"><b>2026</b><em>Plant AI</em></span>
+        </button>
+        <a class="action" href="https://www.linkedin.com/in/harshad-prasad-a27791305/" target="_blank" rel="noopener noreferrer"><svg><use href="#linkedin"/></svg> View on LinkedIn</a>
+      </article>
+
+      <article class="card compact education">
+        <h2><button class="heading-button" data-panel="education">Education<svg><use href="#arrow"/></svg></button></h2>
+        <button class="stages" data-panel="education" aria-label="View schools, current studies and languages">
+          <span><svg><use href="#book"/></svg><b>Class X</b></span>
+          <span><svg><use href="#school"/></svg><b>Class XII</b></span>
+          <span><svg><use href="#cap"/></svg><b>AI/ML</b></span>
+        </button>
+      </article>
+    </section>
+  </main>
+
+  <dialog id="details" aria-labelledby="detail-title">
+    <header><h2 id="detail-title"></h2><button class="close" aria-label="Close"><svg><use href="#close"/></svg></button></header>
+    <div id="detail-body"></div>
+  </dialog>
+  <dialog id="share-profile" aria-labelledby="share-title">
+    <header><h2 id="share-title">Share Profile</h2><button class="close" aria-label="Close"><svg><use href="#close"/></svg></button></header>
+    <div class="tabs" role="tablist" aria-label="Share format">
+      <button id="card-tab" aria-selected="true" role="tab" aria-controls="share-card"><svg><use href="#cards"/></svg> Card</button>
+      <button id="qr-tab" aria-selected="false" tabindex="-1" role="tab" aria-controls="share-code"><svg><use href="#qr"/></svg> QR Code</button>
+    </div>
+    <div class="preview">
+      <div role="tabpanel" id="share-card" aria-labelledby="card-tab">
+        <div class="mini-person"><img src="assets/harshad.jpg" alt="" width="64" height="64"><div><strong>Harshad Prasad</strong><span>Aspiring AI/ML Engineer</span></div></div>
+        <div class="mini-panels"><div class="mini-gh"><b><svg><use href="#github"/></svg> @harshadtech22</b><div id="mini-grid"></div></div><div id="mini-tech"></div></div>
+        <div class="mini-link"><span>Mumbai, India</span><a class="share-url" target="_blank" rel="noopener noreferrer"></a></div>
+      </div>
+      <div role="tabpanel" id="share-code" aria-labelledby="qr-tab" hidden><div id="qrcode"></div><a class="share-url" target="_blank" rel="noopener noreferrer"></a></div>
+    </div>
+    <div class="social">
+      <a id="wa" target="_blank" rel="noreferrer noopener"><svg><use href="#whatsapp"/></svg>WhatsApp</a>
+      <a id="li" target="_blank" rel="noreferrer noopener"><svg><use href="#linkedin"/></svg>LinkedIn</a>
+      <a id="tw" target="_blank" rel="noreferrer noopener"><svg viewBox="0 0 24 24"><path d="M4 3h5l12 18h-5zM20 3l-7 8M4 21l7-8"/></svg>X (Twitter)</a>
+      <button id="more" aria-expanded="false" aria-controls="more-menu"><svg viewBox="0 0 24 24"><path stroke-width="4" d="M4 12h.1m7.9 0h.1m7.9 0h.1"/></svg>More</button>
+      <div id="more-menu" hidden><button id="copy">Copy link</button><button id="native" hidden>Share via device</button><a id="save-qr" download="Harshad-Prasad-QR.svg">Save QR code</a></div>
+    </div>
+    <output id="status" aria-live="polite"></output>
+  </dialog>
+</body>
+</html>
